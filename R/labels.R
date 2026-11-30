@@ -1,4 +1,5 @@
 
+#' @importFrom sousChef.utils .cli_run key
 #' @export
 labels.recipe <- \(object, ...) {
   

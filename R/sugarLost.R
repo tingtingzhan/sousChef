@@ -1,5 +1,5 @@
 
-
+#' @importFrom sousChef.utils key
 sugarLost <- \(x) {
   
   if ('_yeast$' %in% x) {

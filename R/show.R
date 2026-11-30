@@ -1,6 +1,7 @@
 
 #' @rdname recipe
 #' @param object a \linkS4class{recipe} object
+#' @importFrom sousChef.utils fmtURL
 #' @export
 setMethod(f = show, signature = 'recipe', definition = \(object) {
   

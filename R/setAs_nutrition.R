@@ -1,7 +1,7 @@
 
 
 
-
+#' @importFrom sousChef.utils waterEvap
 setAs(from = 'recipe', to = 'nutrition', def = \(from) {
   
   x <- from; from <- NULL

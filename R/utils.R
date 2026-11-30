@@ -19,7 +19,7 @@ if (FALSE) {
 
 
 
-
+#' @importFrom sousChef.utils fmtURL
 add_author_url <- \(x, name, ..., text = x[['author']]) {
   v <- x[[name]]
   nv <- length(v)
@@ -46,6 +46,7 @@ add_author_url1 <- \(x) {
 }
 
 
+#' @importFrom sousChef.utils fmtURL
 add_youtube <- \(x, name, ...) {
   v <- x[[name]]
   nv <- length(v)
@@ -60,6 +61,7 @@ add_youtube <- \(x, name, ...) {
 
 
 
+#' @importFrom sousChef.utils fmtURL
 add_youtube_recipe <- \(x, name, text1, text2, ...) {
   v <- x[[name]]
   nv <- length(v)

@@ -13,5 +13,13 @@ import(sousChef.ingredient)
 import(sousChef.nutrition)
 import(sousChef.spice)
 import(sousChef.tool)
-import(sousChef.utils)
+importClassesFrom(sousChef.ingredient,ingredient)
 importFrom(generics,prune)
+importFrom(sousChef.ingredient,.clean_ingredient)
+importFrom(sousChef.utils,
+  .cli_run,
+  fmtURL,
+  key,
+  sys_call_name,
+  waterEvap
+)

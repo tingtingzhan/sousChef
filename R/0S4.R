@@ -23,6 +23,7 @@
 #' @slot portion \link[base]{numeric} scalar or \link[base]{vector}, weight of raw portion (in grams)
 #' 
 #' @name recipe
+#' @importClassesFrom sousChef.ingredient ingredient
 #' @aliases recipe-class
 #' @export
 setClass(Class = 'recipe', contains = 'ingredient', slots = c(
@@ -56,6 +57,8 @@ setClass(Class = 'recipe', contains = 'ingredient', slots = c(
 #' @details
 #' The helper function [recipe()] converts raw user input into the (slots of) \linkS4class{recipe}-class.
 #' 
+#' @importFrom sousChef.ingredient .clean_ingredient
+#' @importFrom sousChef.utils sys_call_name
 #' @export
 recipe <- \(no_eval = sys_call_name(which = -2), ...) {
   

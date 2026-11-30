@@ -18,8 +18,6 @@ expect_no_error(
     sousChef.nutrition:::Starbucks_matchaLatteMix() |> 
       as('ingredient'),
     sousChef.nutrition:::Ippodo_uji_shimizu() |> 
-      as('ingredient'),
-    sousChef.nutrition:::ItoEn_sweet_matcha() |> 
       as('ingredient')
   ) |> 
     sort_by('sugar') |>

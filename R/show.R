@@ -1,5 +1,5 @@
 
-#' @rdname recipe
+#' @rdname recipe-class
 #' @param object a \linkS4class{recipe} object
 #' @importFrom sousChef.utils fmtURL
 #' @export

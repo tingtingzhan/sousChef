@@ -66,30 +66,13 @@ recipe <- \(no_eval = sys_call_name(which = -2), ...) {
   x <- list(...)
   if (!length(x$call)) x$call <- call(name = 'quote', no_eval)
   
-  #obj <- list(
-  #  asNamespace('sousChef'),
-  #  #asNamespace('sousChef.recipe'),
-  #  .GlobalEnv
-  #) |>
-  #  lapply(FUN = as.list.environment) |>
-  #  do.call(what = 'c', args = _)
-  
-  #is_author <- obj |>
-  #  vapply(FUN = inherits, what = 'author', FUN.VALUE = NA)
-  #is_youtube <- obj |>
-  #  vapply(FUN = inherits, what = 'youtube', FUN.VALUE = NA)
-  #is_youtubeRecipe <- obj |>
-  #  vapply(FUN = inherits, what = 'youtubeRecipe', FUN.VALUE = NA)
-  
   x <- x |>
     .clean_ingredient() |>
     add_author_url1() |>
-    #Reduce(f = '+', init = _, x = obj[is_youtube]) |>
-    #Reduce(f = '+', init = _, x = obj[is_youtubeRecipe]) |>
-    #Reduce(f = '+', init = _, x = obj[is_author])
     Reduce(
       f = '+', init = _, 
       x = all_objects_search(
+        pattern = '^sousChef',
         what = c('author', 'youtube', 'youtubeRecipe')
       )
     )

@@ -1,5 +1,6 @@
 
 #' @importFrom sousChef.utils .cli_run key
+#' @importFrom fastmd get_pkg
 #' @export
 labels.recipe <- \(object, ...) {
   
@@ -66,11 +67,9 @@ labels.recipe <- \(object, ...) {
   
   if (!identical(x@call, quote(`<UNDEFINED>`))) { 
     # e.g., **not** from setAs(from = 'nutrition', to = 'recipe')
+    x_call <- as.character(x@call)
     nm <- nm |>
-      .cli_run(
-        pkg = 'sousChef',
-        fun = as.character(x@call)
-      )
+      .cli_run(pkg = get_pkg(x_call), fun = x_call)
   }
   
   if (!length(x@author)) return(nm)

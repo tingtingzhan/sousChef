@@ -21,6 +21,7 @@ import(sousChef.nutrition)
 import(sousChef.spice)
 import(sousChef.tool)
 importClassesFrom(sousChef.ingredient,ingredient)
+importFrom(fastmd,all_objects_search)
 importFrom(generics,prune)
 importFrom(sousChef.ingredient,.clean_ingredient)
 importFrom(sousChef.utils,

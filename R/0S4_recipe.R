@@ -57,6 +57,7 @@ setClass(Class = 'recipe', contains = 'ingredient', slots = c(
 #' 
 #' @importFrom sousChef.ingredient .clean_ingredient
 #' @importFrom sousChef.utils sys_call_name
+#' @importFrom fastmd all_objects_search
 #' @export
 recipe <- \(no_eval = sys_call_name(which = -2), ...) {
   
@@ -65,26 +66,33 @@ recipe <- \(no_eval = sys_call_name(which = -2), ...) {
   x <- list(...)
   if (!length(x$call)) x$call <- call(name = 'quote', no_eval)
   
-  obj <- list(
-    asNamespace('sousChef'),
-    .GlobalEnv
-  ) |>
-    lapply(FUN = as.list.environment) |>
-    do.call(what = 'c', args = _)
+  #obj <- list(
+  #  asNamespace('sousChef'),
+  #  #asNamespace('sousChef.recipe'),
+  #  .GlobalEnv
+  #) |>
+  #  lapply(FUN = as.list.environment) |>
+  #  do.call(what = 'c', args = _)
   
-  is_author <- obj |>
-    vapply(FUN = inherits, what = 'author', FUN.VALUE = NA)
-  is_youtube <- obj |>
-    vapply(FUN = inherits, what = 'youtube', FUN.VALUE = NA)
-  is_youtubeRecipe <- obj |>
-    vapply(FUN = inherits, what = 'youtubeRecipe', FUN.VALUE = NA)
+  #is_author <- obj |>
+  #  vapply(FUN = inherits, what = 'author', FUN.VALUE = NA)
+  #is_youtube <- obj |>
+  #  vapply(FUN = inherits, what = 'youtube', FUN.VALUE = NA)
+  #is_youtubeRecipe <- obj |>
+  #  vapply(FUN = inherits, what = 'youtubeRecipe', FUN.VALUE = NA)
   
   x <- x |>
     .clean_ingredient() |>
     add_author_url1() |>
-    Reduce(f = '+', init = _, x = obj[is_youtube]) |>
-    Reduce(f = '+', init = _, x = obj[is_youtubeRecipe]) |>
-    Reduce(f = '+', init = _, x = obj[is_author])
+    #Reduce(f = '+', init = _, x = obj[is_youtube]) |>
+    #Reduce(f = '+', init = _, x = obj[is_youtubeRecipe]) |>
+    #Reduce(f = '+', init = _, x = obj[is_author])
+    Reduce(
+      f = '+', init = _, 
+      x = all_objects_search(
+        what = c('author', 'youtube', 'youtubeRecipe')
+      )
+    )
   
   # non-standard author
   

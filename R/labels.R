@@ -67,9 +67,8 @@ labels.recipe <- \(object, ...) {
   
   if (!identical(x@call, quote(`<UNDEFINED>`))) { 
     # e.g., **not** from setAs(from = 'nutrition', to = 'recipe')
-    x_call <- as.character(x@call)
     nm <- nm |>
-      .cli_run(pkg = get_pkg(x_call), fun = x_call)
+      .cli_run(fun = as.character(x@call))
   }
   
   if (!length(x@author)) return(nm)

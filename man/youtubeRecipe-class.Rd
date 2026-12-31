@@ -3,7 +3,14 @@
 \docType{class}
 \name{youtubeRecipe-class}
 \alias{youtubeRecipe-class}
+\alias{youtubeRecipe}
 \title{\linkS4class{youtubeRecipe}}
+\usage{
+youtubeRecipe(...)
+}
+\arguments{
+\item{...}{see \strong{Slots}}
+}
 \description{
 \linkS4class{youtubeRecipe}
 }

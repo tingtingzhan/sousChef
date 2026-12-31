@@ -15,6 +15,13 @@ setClass(Class = 'author', slots = c(
   text = 'character'
 ))
 
+#' @rdname author-class
+#' @param ... see **Slots**
+#' @export
+author <- \(...) {
+  new(Class = 'author', ...)
+}
+
 
 #' @importFrom sousChef.utils fmtURL
 #' @export
@@ -51,6 +58,13 @@ setClass(Class = 'youtube', slots = c(
   text = 'character'
 ))
 
+#' @rdname youtube-class
+#' @param ... see **Slots**
+#' @export
+youtube <- \(...) {
+  new(Class = 'youtube', ...)
+}
+
 
 #' @importFrom sousChef.utils fmtURL
 #' @export
@@ -82,6 +96,15 @@ setClass(Class = 'youtubeRecipe', slots = c(
   text1 = 'character',
   text2 = 'character'
 ))
+
+
+#' @rdname youtubeRecipe-class
+#' @param ... see **Slots**
+#' @export
+youtubeRecipe <- \(...) {
+  new(Class = 'youtubeRecipe', ...)
+}
+
 
 
 #' @importFrom sousChef.utils fmtURL

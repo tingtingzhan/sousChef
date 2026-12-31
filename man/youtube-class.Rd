@@ -3,7 +3,14 @@
 \docType{class}
 \name{youtube-class}
 \alias{youtube-class}
+\alias{youtube}
 \title{\linkS4class{youtube}}
+\usage{
+youtube(...)
+}
+\arguments{
+\item{...}{see \strong{Slots}}
+}
 \description{
 \linkS4class{youtube}
 }

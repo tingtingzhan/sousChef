@@ -3,7 +3,14 @@
 \docType{class}
 \name{author-class}
 \alias{author-class}
+\alias{author}
 \title{\linkS4class{author}}
+\usage{
+author(...)
+}
+\arguments{
+\item{...}{see \strong{Slots}}
+}
 \description{
 \linkS4class{author}
 }

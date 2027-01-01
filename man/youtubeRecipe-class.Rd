@@ -19,6 +19,9 @@ youtubeRecipe(...)
 \description{
 \linkS4class{youtubeRecipe}
 }
+\details{
+The helper function \code{\link[=youtubeRecipe]{youtubeRecipe()}} converts raw user input into the (slots of) a \linkS4class{youtubeRecipe} object.
+}
 \section{Slots}{
 
 \describe{

@@ -53,7 +53,7 @@ setClass(Class = 'recipe', contains = 'ingredient', slots = c(
 #' @param ... raw user input
 #' 
 #' @details
-#' The helper function [recipe()] converts raw user input into the (slots of) \linkS4class{recipe}-class.
+#' The helper function [recipe()] converts raw user input into the (slots of) a \linkS4class{recipe} object.
 #' 
 #' @importFrom sousChef.ingredient .clean_ingredient
 #' @importFrom sousChef.utils sys_call_name

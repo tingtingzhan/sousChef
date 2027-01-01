@@ -17,6 +17,8 @@ setClass(Class = 'author', slots = c(
 
 #' @rdname author-class
 #' @param ... see **Slots**
+#' @details
+#' The helper function [author()] converts raw user input into the (slots of) a \linkS4class{author} object.
 #' @export
 author <- \(...) {
   new(Class = 'author', ...)
@@ -85,6 +87,8 @@ setClass(Class = 'youtube', slots = c(
 
 #' @rdname youtube-class
 #' @param ... see **Slots**
+#' @details
+#' The helper function [youtube()] converts raw user input into the (slots of) a \linkS4class{youtube} object.
 #' @export
 youtube <- \(...) {
   new(Class = 'youtube', ...)
@@ -153,6 +157,8 @@ setClass(Class = 'youtubeRecipe', slots = c(
 
 #' @rdname youtubeRecipe-class
 #' @param ... see **Slots**
+#' @details
+#' The helper function [youtubeRecipe()] converts raw user input into the (slots of) a \linkS4class{youtubeRecipe} object.
 #' @export
 youtubeRecipe <- \(...) {
   new(Class = 'youtubeRecipe', ...)

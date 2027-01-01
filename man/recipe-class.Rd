@@ -22,7 +22,7 @@ recipe(no_eval = sys_call_name(which = -2), ...)
 \linkS4class{recipe}
 }
 \details{
-The helper function \code{\link[=recipe]{recipe()}} converts raw user input into the (slots of) \linkS4class{recipe}-class.
+The helper function \code{\link[=recipe]{recipe()}} converts raw user input into the (slots of) a \linkS4class{recipe} object.
 }
 \section{Slots}{
 

@@ -19,6 +19,9 @@ author(...)
 \description{
 \linkS4class{author}
 }
+\details{
+The helper function \code{\link[=author]{author()}} converts raw user input into the (slots of) a \linkS4class{author} object.
+}
 \section{Slots}{
 
 \describe{

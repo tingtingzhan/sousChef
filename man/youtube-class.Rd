@@ -19,6 +19,9 @@ youtube(...)
 \description{
 \linkS4class{youtube}
 }
+\details{
+The helper function \code{\link[=youtube]{youtube()}} converts raw user input into the (slots of) a \linkS4class{youtube} object.
+}
 \section{Slots}{
 
 \describe{
